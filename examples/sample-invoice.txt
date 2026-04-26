@@ -1,0 +1,26 @@
+                          INVOICE
+
+Acme Widgets Ltd                          Invoice #: INV-2024-0042
+12 Industrial Estate                       Issue Date: 12 August 2024
+Bengaluru, Karnataka, India 560001         Currency: INR
+Tax ID (GSTIN): 29ABCDE1234F1Z5
+
+Bill To:
+Beta Industries Pvt Ltd
+44 Corporate Park, Hyderabad
+Telangana, India 500032
+
+----------------------------------------------------------------
+  Description            Qty       Unit Price        Line Total
+----------------------------------------------------------------
+  Widget Type A          10            250.00          2,500.00
+  Widget Type B           4            800.00          3,200.00
+----------------------------------------------------------------
+                                       Subtotal:       5,700.00
+                                       GST (18%):      1,026.00
+                                       --------       ---------
+                                       Total:          6,726.00
+----------------------------------------------------------------
+
+Payment due within 30 days.
+Thank you for your business.

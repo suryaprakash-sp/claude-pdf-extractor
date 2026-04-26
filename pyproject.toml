@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=64", "setuptools_scm[toml]>=8"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-pdf-extractor"
+version = "0.1.0"
+description = "A small, production-shaped Claude-powered PDF extractor with schema validation, retries, and audit metadata."
+authors = [{name = "Surya Prakash Manubolu", email = "suryaprakash.manubolu@gmail.com"}]
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.39.0",
+    "pydantic>=2.6.0",
+    "pdfplumber>=0.11.0",
+    "python-dotenv>=1.0.0",
+    "click>=8.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-mock>=3.12.0",
+    "ruff>=0.5.0",
+]
+
+[project.scripts]
+extractor = "extractor.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/suryaprakash-sp/claude-pdf-extractor"
+Issues = "https://github.com/suryaprakash-sp/claude-pdf-extractor/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
